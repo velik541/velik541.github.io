@@ -627,7 +627,7 @@ footer a:hover{color:#fff}
 /* ============ ЗАПОЛНИ СВОИ КОНТАКТЫ ============ */
 const CONTACT = {
   web3forms: "038a1c9b-58f7-4e62-bbcd-e4b252b4de91",  // ключ с web3forms.com — заявки будут приходить тебе на почту
-  telegram: "",   // например "daniel_dev" (без @)
+  telegram: "Griffithli",   // например "daniel_dev" (без @)
   whatsapp: "",   // например "972501234567" (только цифры)
   email: ""       // например "hello@example.com"
 };
@@ -794,7 +794,7 @@ addEventListener("resize",movePill);
 
 /* ---------- contacts ---------- */
 (function(){const cl=$("#clinks");
- if(CONTACT.telegram)cl.insertAdjacentHTML("afterbegin",`<a class="btn" href="https://t.me/${CONTACT.telegram}" target="_blank" rel="noreferrer">Telegram</a>`);
+ if(CONTACT.telegram)cl.insertAdjacentHTML("afterbegin",`<a class="btn" href="https://t.me/${CONTACT.telegram}" target="_blank" rel="noreferrer">Telegram · @${CONTACT.telegram}</a>`);
  if(CONTACT.whatsapp)cl.insertAdjacentHTML("afterbegin",`<a class="btn" href="https://wa.me/${CONTACT.whatsapp}" target="_blank" rel="noreferrer">WhatsApp</a>`);
  if(CONTACT.email)cl.insertAdjacentHTML("afterbegin",`<a class="btn" href="mailto:${CONTACT.email}">${CONTACT.email}</a>`);
  $("#cform").addEventListener("submit",async e=>{e.preventDefault();const form=e.target,f=new FormData(form),st=$("#fstat"),btn=form.querySelector("button");
